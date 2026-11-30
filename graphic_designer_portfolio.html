@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Independent graphic designer and brand identity creative director portfolio.">
+<title>Portfolio — Independent Designer</title>
+<style>
+:root{--ink:#151515;--paper:#f4f1eb;--muted:#77736d;--line:#d8d3cb;--lime:#d6fa62;--orange:#ff6b45;--blue:#6d8cff;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.brand{font-weight:800;letter-spacing:-.05em;font-size:17px}.brand span{font-weight:400;color:var(--muted)}
+.navlinks{display:flex;gap:28px}.navlinks a:hover{opacity:.55}.availability{display:flex;align-items:center;gap:8px;color:#4d5d2a}.dot{width:7px;height:7px;border-radius:50%;background:#85b637;display:inline-block;box-shadow:0 0 0 4px #85b63720}
+.hero{padding:85px 0 54px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:24px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(56px,10.5vw,142px);letter-spacing:-.09em;line-height:.86;margin:25px 0 24px;font-weight:700;max-width:1000px}.hero h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.08em}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.hero-copy{font-size:17px;line-height:1.6;max-width:430px;color:#55514c}.hero-copy strong{color:var(--ink)}.hero-meta{text-align:right;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.8;color:var(--muted)}
+.hero-art{margin-top:42px;height:340px;background:var(--ink);position:relative;overflow:hidden;border-radius:2px;display:flex;align-items:center;justify-content:center}
+.hero-art:before{content:"DESIGN";position:absolute;color:var(--paper);font-size:clamp(75px,18vw,230px);font-weight:900;letter-spacing:-.1em;line-height:1;opacity:.96;transform:rotate(-8deg);left:3%;top:19%}
+.hero-art:after{content:"THINK / MAKE / MATTER";position:absolute;right:28px;bottom:22px;color:var(--lime);font-size:11px;letter-spacing:.16em}
+.art-orb{width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff9d8 0,#ffbd68 22%,#ff6b45 52%,#a32825 80%);mix-blend-mode:screen;position:absolute;right:18%;top:18%;box-shadow:0 0 75px #ff6b4560}
+.art-ring{position:absolute;width:330px;height:330px;border:1px solid #d6fa6270;border-radius:50%;right:12%;top:4%;transform:rotate(27deg)}.art-ring:after{content:"";position:absolute;width:12px;height:12px;background:var(--lime);border-radius:50%;top:13%;left:15%}
+.art-label{position:absolute;left:28px;bottom:25px;color:#a8a49c;font:italic 14px var(--serif)}
+.section{padding:88px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.section-head h2{font-size:clamp(36px,5vw,62px);letter-spacing:-.07em;margin:12px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:230px;line-height:1.6;text-align:right}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project{display:block}.project-visual{height:390px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;transition:transform .35s ease}.project:hover .project-visual{transform:translateY(-4px)}
+.project:nth-child(1) .project-visual{background:#e3d6bd}.project:nth-child(2) .project-visual{background:#d8e0d1}.project:nth-child(3) .project-visual{background:#202323}.project:nth-child(4) .project-visual{background:#e6b8a5}
+.visual-tag{position:absolute;top:17px;left:18px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;z-index:2}
+.package{width:240px;height:290px;background:#243e32;box-shadow:18px 24px 30px #0002;transform:rotate(-7deg);padding:24px;color:#f1e7d2;position:relative}.package:after{content:"";position:absolute;inset:12px;border:1px solid #ffffff38}.package small{font-size:9px;letter-spacing:.2em}.package b{display:block;font-size:42px;line-height:.85;letter-spacing:-.08em;margin-top:35px}.package .leaf{position:absolute;bottom:36px;right:32px;width:88px;height:128px;border-radius:100% 0 100% 0;transform:rotate(35deg);background:linear-gradient(140deg,#a9c77d,#56744b)}
+.poster{width:280px;height:340px;background:#f2f3df;transform:rotate(4deg);padding:25px;position:relative;box-shadow:14px 20px 25px #0002;color:#244d41}.poster h3{font-size:45px;line-height:.82;letter-spacing:-.09em;margin:10px 0}.poster .sun{position:absolute;width:155px;height:155px;border-radius:50%;background:#f0a14e;right:26px;bottom:45px}.poster .wave{position:absolute;left:0;bottom:0;width:100%;height:110px;background:#497e71;clip-path:polygon(0 32%,20% 5%,44% 38%,70% 12%,100% 35%,100% 100%,0 100%)}
+.campaign{width:85%;height:285px;background:#d6fa62;position:relative;padding:24px;transform:rotate(-3deg);overflow:hidden;color:#161b15}.campaign .big{font-size:clamp(45px,7vw,90px);font-weight:900;line-height:.8;letter-spacing:-.1em}.campaign .circle{position:absolute;width:220px;height:220px;border-radius:50%;border:25px solid #ff6b45;right:-15px;bottom:-55px}.campaign .small{position:absolute;bottom:20px;left:24px;font-size:10px;letter-spacing:.12em}
+.book{width:235px;height:315px;background:#c44935;transform:rotate(7deg);box-shadow:18px 20px 28px #0003;padding:24px;color:#f5e9d9;position:relative}.book:before{content:"";position:absolute;left:18px;top:0;bottom:0;width:2px;background:#ffffff45}.book .title{font-family:var(--serif);font-size:52px;line-height:.82;letter-spacing:-.07em;margin-top:28px}.book .shape{position:absolute;width:100px;height:100px;border:1px solid #f5e9d9;border-radius:50%;right:25px;bottom:26px}.project-info{padding:17px 0 26px;display:flex;justify-content:space-between;align-items:start;border-bottom:1px solid var(--line)}.project-info h3{margin:0;font-size:19px;letter-spacing:-.04em}.project-info p{margin:7px 0 0;font-size:12px;color:var(--muted)}.project-info .number{font-size:11px;color:var(--muted)}
+.about{background:var(--ink);color:var(--paper);padding:88px 0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.about h2{font-size:clamp(44px,7vw,86px);line-height:.92;letter-spacing:-.08em;margin:20px 0}.about h2 em{font-family:var(--serif);font-weight:400}.about-text{color:#c5c1b9;font-size:16px;line-height:1.75;max-width:540px}.about-text strong{color:white}.stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}.stat{border-top:1px solid #454545;padding-top:13px}.stat b{font-size:32px;letter-spacing:-.06em}.stat span{display:block;color:#a5a19a;font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-top:6px}
+.about-graphic{height:430px;background:#292929;position:relative;overflow:hidden}.about-graphic .letter{font-size:360px;font-weight:900;line-height:1;letter-spacing:-.12em;color:var(--lime);position:absolute;left:-32px;top:-20px}.about-graphic .stamp{position:absolute;right:26px;bottom:25px;border:1px solid #f4f1eb;padding:12px 16px;border-radius:50%;transform:rotate(-12deg);font-size:10px;text-transform:uppercase;letter-spacing:.14em}
+.services{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:32px}.service{padding:20px 16px 20px 0;border-bottom:1px solid var(--line)}.service .idx{font-size:10px;color:var(--muted)}.service h3{font-size:18px;margin:22px 0 10px;letter-spacing:-.04em}.service p{font-size:12px;color:var(--muted);line-height:1.6;margin:0;max-width:210px}
+.contact{padding:90px 0 55px}.contact h2{font-size:clamp(50px,9vw,112px);line-height:.86;letter-spacing:-.09em;margin:22px 0}.contact h2 em{font-family:var(--serif);font-weight:400}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-top:34px}.contact-row p{max-width:400px;line-height:1.6;color:#5e5a55;font-size:15px}.button{display:inline-flex;align-items:center;gap:20px;background:var(--ink);color:var(--paper);padding:16px 20px;font-size:11px;text-transform:uppercase;letter-spacing:.1em;transition:background .2s}.button:hover{background:#4b4b4b}.button span{font-size:18px}
+footer{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}footer a{color:var(--ink)}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}nav{height:66px}.navlinks{gap:14px}.navlinks a:nth-child(2){display:none}.availability{font-size:0}.hero{padding-top:62px}.hero-bottom{align-items:start;flex-direction:column}.hero-meta{text-align:left}.hero-art{height:240px}.art-orb{width:150px;height:150px;right:14%;top:17%}.art-ring{width:230px;height:230px;right:6%}.section{padding:60px 0}.section-head{align-items:start;flex-direction:column;gap:14px}.section-head p{text-align:left}.projects{grid-template-columns:1fr;gap:8px}.project-visual{height:340px}.about-grid{grid-template-columns:1fr;gap:30px}.about-graphic{height:330px}.about-graphic .letter{font-size:290px}.services{grid-template-columns:1fr 1fr}.service{padding-right:12px}.contact-row{align-items:start;flex-direction:column}.contact{padding-top:65px}footer{gap:15px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#top">STUDIO<span> / DESIGN</span></a>
+  <div class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+  <div class="availability"><span class="dot"></span> Available for select projects</div>
+</nav>
+<header class="hero" id="top">
+  <div class="eyebrow">Independent designer · Art direction · Brand identity</div>
+  <h1>Ideas made<br><em>impossible</em> to ignore.</h1>
+  <div class="hero-bottom">
+    <div class="hero-copy">I turn complex ideas into <strong>clear, confident visual stories</strong>—building brands, campaigns, and experiences with purpose and personality.</div>
+    <div class="hero-meta">15 years of creative practice<br>Strategy · Design · Direction</div>
+  </div>
+  <div class="hero-art" aria-label="Abstract typographic hero artwork">
+    <div class="art-orb"></div><div class="art-ring"></div><div class="art-label">A point of view, built into every pixel.</div>
+  </div>
+</header>
+
+<section class="section" id="work">
+  <div class="section-head"><div><div class="eyebrow">Selected projects</div><h2>Design with a point of view.</h2></div><p>Identity, campaigns, packaging, and visual systems. A selection of conceptual portfolio explorations.</p></div>
+  <div class="projects">
+    <a class="project" href="#contact"><div class="project-visual"><span class="visual-tag">01 / Identity & packaging</span><div class="package"><small>BOTANICAL / DAILY</small><b>ROOT<br>RITUAL</b><div class="leaf"></div></div></div><div class="project-info"><div><h3>Root Ritual</h3><p>Botanical wellness · Brand identity & packaging</p></div><span class="number">↗</span></div></a>
+    <a class="project" href="#contact"><div class="project-visual"><span class="visual-tag">02 / Art direction</span><div class="poster"><small>SUMMER CULTURE FESTIVAL</small><h3>FIND<br>YOUR<br>FLOW.</h3><div class="sun"></div><div class="wave"></div></div></div><div class="project-info"><div><h3>Find Your Flow</h3><p>Culture festival · Campaign & poster system</p></div><span class="number">↗</span></div></a>
+    <a class="project" href="#contact"><div class="project-visual"><span class="visual-tag">03 / Campaign system</span><div class="campaign"><div class="big">MAKE<br>ROOM.</div><div class="circle"></div><div class="small">AWARENESS CAMPAIGN / 2025</div></div></div><div class="project-info"><div><h3>Make Room</h3><p>Creative community · Social campaign</p></div><span class="number">↗</span></div></a>
+    <a class="project" href="#contact"><div class="project-visual"><span class="visual-tag">04 / Editorial</span><div class="book"><small>THE ART OF SEEING</small><div class="title">Less,<br>but<br>better.</div><div class="shape"></div></div></div><div class="project-info"><div><h3>Less, But Better</h3><p>Independent publication · Editorial design</p></div><span class="number">↗</span></div></a>
+  </div>
+</section>
+</div>
+
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div><div class="eyebrow">A little about me</div><h2>Good design<br>is <em>felt</em> before<br>it’s explained.</h2><div class="about-text">I’m an independent graphic designer and art director with a multidisciplinary approach to visual communication. I believe the strongest work sits where <strong>strategy, craft, and a little unexpectedness</strong> meet.<br><br>From the first question to the final file, I bring curiosity, clarity, and a detail-driven eye to every collaboration.</div><div class="stats"><div class="stat"><b>15+</b><span>Years in design</span></div><div class="stat"><b>360°</b><span>Creative thinking</span></div></div></div>
+<div class="about-graphic"><div class="letter">A</div><div class="stamp">Curiosity<br>over convention</div></div>
+</div>
+</section>
+
+<div class="wrap">
+<section class="section" id="services">
+<div class="section-head"><div><div class="eyebrow">What I do</div><h2>From thought to form.</h2></div><p>Flexible creative support from foundational thinking to final delivery.</p></div>
+<div class="services">
+<div class="service"><span class="idx">01</span><h3>Brand identity</h3><p>Positioning, logo systems, visual language, guidelines, and brand assets.</p></div>
+<div class="service"><span class="idx">02</span><h3>Art direction</h3><p>Creative concepts, visual storytelling, image direction, and campaign systems.</p></div>
+<div class="service"><span class="idx">03</span><h3>Digital design</h3><p>Social content, digital campaigns, landing pages, and platform-ready design.</p></div>
+<div class="service"><span class="idx">04</span><h3>Editorial & packaging</h3><p>Print layouts, publication design, packaging, and thoughtful production.</p></div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="eyebrow">Have a good idea?</div><h2>Let’s make it<br><em>mean something.</em></h2>
+<div class="contact-row"><p>Have a project, a challenge, or a brand that needs a clearer point of view? I’d love to hear what you’re building.</p><a class="button" href="mailto:hello@yourname.design">Start a conversation <span>↗</span></a></div>
+</section>
+<footer><span>© 2026 · Independent Design Practice</span><span>Portfolio concept — replace details & project work</span><a href="#top">Back to top ↑</a></footer>
+</div>
+</body>
+</html>
